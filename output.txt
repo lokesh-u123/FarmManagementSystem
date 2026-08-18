@@ -1,0 +1,5 @@
+Operating System
+Data Structures
+Artificial Intelligence
+Machine Learning
+Computer Networks
